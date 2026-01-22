@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Clientes</title>
+</head>
+<body>
+
+    <h1>Lista de Clientes</h1>
+
+    <ul>
+        {% for cliente in clientes %}
+            <li>
+    {{ cliente[1] }} - {{ cliente[2] }}
+    |
+    <a href="/editar/{{ cliente[0] }}">Editar</a>
+    |
+    <a href="/deletar/{{ cliente[0] }}">Excluir</a>
+</li>
+
+        {% endfor %}
+    </ul>
+
+    <br>
+    <a href="/">Voltar ao cadastro</a>
+
+</body>
+</html>

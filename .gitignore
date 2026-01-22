@@ -1,0 +1,14 @@
+# Ambiente virtual
+.venv/
+
+# Variáveis de ambiente
+.env
+
+# Banco local
+banco.db
+
+# Cache Python
+__pycache__/
+
+# Configurações da IDE
+.idea/
